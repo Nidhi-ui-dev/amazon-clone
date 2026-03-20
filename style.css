@@ -1,0 +1,168 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f3f3;
+}
+
+/* Menu */
+.menu {
+  display: flex;
+  gap: 20px;
+  background: #232f3e;
+  color: white;
+  padding: 10px 20px;
+  flex-wrap: wrap;
+}
+
+.menu p {
+  margin: 0;
+  cursor: pointer;
+}
+
+/* Navbar */
+.nav {
+  background: #131921;
+  color: white;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.logo {
+  margin: 0;
+  color: orange;
+}
+
+.nav input {
+  padding: 8px;
+  width: 280px;
+  max-width: 100%;
+  border: none;
+  border-radius: 4px;
+}
+
+button {
+  background: #febd69;
+  border: none;
+  padding: 8px 14px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+button:hover {
+  background: #f3a847;
+}
+
+.cart {
+  margin: 0;
+  font-weight: bold;
+}
+
+/* Banner */
+.banner {
+  background: orange;
+  text-align: center;
+  padding: 40px 20px;
+  color: white;
+}
+
+.banner h1,
+.banner p {
+  margin: 10px 0;
+}
+
+/* Home Boxes */
+#homeBox {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  padding: 20px;
+}
+
+.box {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.box:hover {
+  transform: scale(1.03);
+}
+
+.box img {
+  width: 100%;
+  height: 140px;
+  object-fit: contain;
+}
+
+/* Product Cards */
+#box {
+  display: grid;
+  grid-template-columns: repeat(3, 250px);
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  text-align: center;
+  background: white;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  #homeBox {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  #box {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .nav {
+    justify-content: center;
+  }
+}
+
+/* Mobile */
+@media (max-width: 500px) {
+  #homeBox {
+    grid-template-columns: 1fr;
+  }
+
+  #box {
+    grid-template-columns: 1fr;
+  }
+
+  .nav {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .nav input {
+    width: 90%;
+  }
+
+  .menu {
+    gap: 10px;
+  }
+}
